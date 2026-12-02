@@ -8,7 +8,7 @@ Predicts student performance based on study hours, previous scores, and sleep ho
 Trains a Linear Regression model using Scikit-learn.
 Splits data into training and testing sets.
 Evaluates model performance using MAE and R² Score.
-Provides an interactive interface using Streamlit.
+
 Technologies
 Python
 Pandas
@@ -29,13 +29,7 @@ bash
 pip install -r requirements.txt
 
 
-Run the application:
-
-bash
-streamlit run app.py
-
 Author
 
 SebasCusu
 
-GitHub Profile
